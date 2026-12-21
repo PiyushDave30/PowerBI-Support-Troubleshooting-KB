@@ -24,6 +24,10 @@ Each article uses the same format: **Issue, Likely cause, Fix, Escalate when**.
 
 **Escalate when:** access needs an admin to change workspace permissions, a license must be assigned, or the user already has the right role and still cannot open the report.
 
+**Screenshot:** Power BI Service, My workspace, where my published reports and semantic models are listed and access is managed.
+
+![Power BI Service, My workspace, where my published reports and semantic models are listed and access is managed.](screenshots/01-workspace-service.png)
+
 ---
 
 ## KB-002: Visual is blank or shows an error
@@ -67,6 +71,14 @@ Each article uses the same format: **Issue, Likely cause, Fix, Escalate when**.
 
 **Escalate when:** the gateway is down, the source system is unavailable, or the data source needs an owner or IT change.
 
+**Screenshot:** Power Query Editor with the applied steps for Sales_Clean (Diwali retail project). A renamed or removed column in these steps is a common cause of refresh errors.
+
+![Power Query Editor with the applied steps for Sales_Clean (Diwali retail project). A renamed or removed column in these steps is a common cause of refresh errors.](screenshots/06-power-query-steps.png)
+
+**Screenshot:** Query Dependencies view showing which source feeds which tables. Useful for tracing where a refresh problem starts.
+
+![Query Dependencies view showing which source feeds which tables. Useful for tracing where a refresh problem starts.](screenshots/07-query-dependencies.png)
+
 ---
 
 ## KB-004: Filter or slicer shows wrong data
@@ -89,6 +101,14 @@ Each article uses the same format: **Issue, Likely cause, Fix, Escalate when**.
 
 **Escalate when:** the data model or DAX logic is wrong and the report owner has to change it.
 
+**Screenshot:** Edit interactions turned on in my Amravati AQI report to check how a visual filters the others.
+
+![Edit interactions turned on in my Amravati AQI report to check how a visual filters the others.](screenshots/04-edit-interactions.png)
+
+**Screenshot:** Model view of the Diwali retail project showing the star schema relationships.
+
+![Model view of the Diwali retail project showing the star schema relationships.](screenshots/05-model-view.png)
+
 ---
 
 ## KB-005: Report is slow to load
@@ -110,6 +130,10 @@ Each article uses the same format: **Issue, Likely cause, Fix, Escalate when**.
 
 **Escalate when:** the slowness is for all users or needs a model or DAX change by the report developer.
 
+**Screenshot:** Performance Analyzer on my Global Movie dashboard showing how long each visual takes to load (in ms).
+
+![Performance Analyzer on my Global Movie dashboard showing how long each visual takes to load (in ms).](screenshots/03-performance-analyzer.png)
+
 ---
 
 ## KB-006: Data is missing because of Row-Level Security (RLS)
@@ -128,3 +152,7 @@ Each article uses the same format: **Issue, Likely cause, Fix, Escalate when**.
 4. Ask the dataset owner to add the user to the correct role.
 
 **Escalate when:** the RLS rule itself is wrong or needs to change, which is the report owner's decision.
+
+**Screenshot:** Manage security roles in Power BI Desktop, where a row-level security role and its DAX filter are set up (practice role in my Global Movie project).
+
+![Manage security roles in Power BI Desktop, where a row-level security role and its DAX filter are set up (practice role in my Global Movie project).](screenshots/02-rls-manage-roles.png)
